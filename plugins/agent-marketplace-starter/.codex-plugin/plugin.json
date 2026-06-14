@@ -1,0 +1,41 @@
+{
+  "name": "agent-marketplace-starter",
+  "version": "0.1.0",
+  "description": "A starter plugin template for publishing agent skills through a GitHub-hosted marketplace.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "[TODO: https://github.com/author/agent-marketplace-starter#readme]",
+  "repository": "[TODO: https://github.com/author/agent-marketplace-starter]",
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "plugin",
+    "marketplace",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Agent Marketplace Starter",
+    "shortDescription": "A GitHub-ready starter for agent plugins and skills.",
+    "longDescription": "Use this template to package reusable agent instructions, optional MCP servers, and marketplace metadata for distribution from GitHub.",
+    "developerName": "[TODO: Author or Team Name]",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "[TODO: https://github.com/author/agent-marketplace-starter]",
+    "privacyPolicyURL": "[TODO: https://github.com/author/agent-marketplace-starter/blob/main/PRIVACY.md]",
+    "termsOfServiceURL": "[TODO: https://github.com/author/agent-marketplace-starter/blob/main/TERMS.md]",
+    "defaultPrompt": [
+      "Help me prepare this plugin for release.",
+      "Review this repository as a marketplace plugin.",
+      "Create a new skill for this plugin."
+    ],
+    "brandColor": "#3B82F6"
+  }
+}

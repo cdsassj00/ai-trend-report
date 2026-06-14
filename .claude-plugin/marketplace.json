@@ -1,0 +1,14 @@
+{
+  "name": "agent-marketplace-starter",
+  "owner": {
+    "name": "[TODO: Author or Team Name]",
+    "email": "[TODO: author@example.com]"
+  },
+  "plugins": [
+    {
+      "name": "agent-marketplace-starter",
+      "source": "./plugins/agent-marketplace-starter",
+      "description": "A starter plugin template for publishing agent skills through a GitHub-hosted marketplace."
+    }
+  ]
+}
