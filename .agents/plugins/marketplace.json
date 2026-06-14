@@ -1,14 +1,14 @@
 {
-  "name": "agent-marketplace-starter",
+  "name": "ai-trend-report-marketplace",
   "interface": {
-    "displayName": "Agent Marketplace Starter"
+    "displayName": "AI Trend Report Plugins"
   },
   "plugins": [
     {
-      "name": "agent-marketplace-starter",
+      "name": "ai-trend-report",
       "source": {
         "source": "local",
-        "path": "./plugins/agent-marketplace-starter"
+        "path": "./plugins/ai-trend-report"
       },
       "policy": {
         "installation": "AVAILABLE",

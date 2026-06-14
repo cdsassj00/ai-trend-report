@@ -14,29 +14,29 @@ function Read-Json($Path) {
 
 $codexMarketplacePath = Join-Path $Root ".agents\plugins\marketplace.json"
 $claudeMarketplacePath = Join-Path $Root ".claude-plugin\marketplace.json"
-$pluginRoot = Join-Path $Root "plugins\agent-marketplace-starter"
+$pluginRoot = Join-Path $Root "plugins\ai-trend-report"
 $codexPluginPath = Join-Path $pluginRoot ".codex-plugin\plugin.json"
 $claudePluginPath = Join-Path $pluginRoot ".claude-plugin\plugin.json"
-$skillPath = Join-Path $pluginRoot "skills\plugin-publisher\SKILL.md"
+$skillPath = Join-Path $pluginRoot "skills\weekly-ai-trend-report\SKILL.md"
 
 $codexMarketplace = Read-Json $codexMarketplacePath
 $claudeMarketplace = Read-Json $claudeMarketplacePath
 $codexPlugin = Read-Json $codexPluginPath
 $claudePlugin = Read-Json $claudePluginPath
 
-if ($codexMarketplace.plugins[0].source.path -ne "./plugins/agent-marketplace-starter") {
+if ($codexMarketplace.plugins[0].source.path -ne "./plugins/ai-trend-report") {
   throw "Codex marketplace source.path is not repo-relative."
 }
 
-if ($claudeMarketplace.plugins[0].source -ne "./plugins/agent-marketplace-starter") {
+if ($claudeMarketplace.plugins[0].source -ne "./plugins/ai-trend-report") {
   throw "Claude marketplace source is not repo-relative."
 }
 
-if ($codexPlugin.name -ne "agent-marketplace-starter") {
+if ($codexPlugin.name -ne "ai-trend-report") {
   throw "Codex plugin name does not match folder name."
 }
 
-if ($claudePlugin.name -ne "agent-marketplace-starter") {
+if ($claudePlugin.name -ne "ai-trend-report") {
   throw "Claude plugin name does not match folder name."
 }
 

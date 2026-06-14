@@ -1,0 +1,5 @@
+{
+  "name": "ai-trend-report",
+  "displayName": "AI Trend Report",
+  "description": "Researches the latest seven days of AI news with varied web searches and produces a cited PDF trend report."
+}

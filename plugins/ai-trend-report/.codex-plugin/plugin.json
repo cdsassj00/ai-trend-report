@@ -1,0 +1,42 @@
+{
+  "name": "ai-trend-report",
+  "version": "0.1.0",
+  "description": "Researches the latest seven days of AI news with varied web searches and produces a cited PDF trend report.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "[TODO: https://github.com/author/ai-trend-report#readme]",
+  "repository": "[TODO: https://github.com/author/ai-trend-report]",
+  "license": "MIT",
+  "keywords": [
+    "ai-news",
+    "trend-report",
+    "web-search",
+    "pdf"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AI Trend Report",
+    "shortDescription": "Searches recent AI news and creates a cited PDF report.",
+    "longDescription": "Use this plugin to research AI trends from the latest seven days of articles, compare multiple search queries and sources, and generate a structured PDF report with citations.",
+    "developerName": "[TODO: Author or Team Name]",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Write",
+      "Web"
+    ],
+    "websiteURL": "[TODO: https://github.com/author/ai-trend-report]",
+    "privacyPolicyURL": "[TODO: https://github.com/author/ai-trend-report/blob/main/PRIVACY.md]",
+    "termsOfServiceURL": "[TODO: https://github.com/author/ai-trend-report/blob/main/TERMS.md]",
+    "defaultPrompt": [
+      "Create this week's AI trend PDF report.",
+      "Research AI news from the last seven days.",
+      "Summarize recent AI product and policy trends."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

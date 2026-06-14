@@ -1,5 +1,7 @@
 # Privacy Policy
 
-[TODO: Describe what data the plugin reads, writes, stores, and sends to external services.]
+This plugin instructs the host agent to perform live web searches and create local report files.
 
-If the plugin only provides local instructions and no external service integration, state that clearly before release.
+By default, generated reports, search logs, and source lists are saved in the user's current workspace. The plugin itself does not include a hosted backend or a built-in data store.
+
+[TODO: Add publisher-specific privacy terms before public distribution.]
